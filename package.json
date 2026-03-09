@@ -1,0 +1,27 @@
+{
+  "name": "armonia-website",
+  "version": "1.0.0",
+  "description": "armon.ia website - Landing page con integración a Airtable",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'Para desarrollo local, abrir public/index.html en el navegador'",
+    "build": "echo 'Static site, no build needed'",
+    "test": "echo 'No tests configured'",
+    "test:airtable": "node scripts/test-airtable.js"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0",
+    "dotenv": "^16.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "landing-page",
+    "static-site",
+    "airtable",
+    "vercel-functions"
+  ],
+  "author": "armon.ia",
+  "license": "UNLICENSED"
+}

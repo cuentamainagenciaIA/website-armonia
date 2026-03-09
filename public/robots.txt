@@ -1,0 +1,12 @@
+# robots.txt for armon.ia
+# https://armon-ia.agency/robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://armon-ia.agency/sitemap.xml
+
+# Disallow admin or sensitive areas (if any in the future)
+# User-agent: *
+# Disallow: /admin/

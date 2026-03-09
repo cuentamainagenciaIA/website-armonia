@@ -1,0 +1,50 @@
+{
+  "name": "armon.ia — Automatización para Empresas",
+  "short_name": "armon.ia",
+  "description": "Soluciones de automatización con IA para empresas. Catálogos inteligentes, sistemas de reservas, reportes automáticos y asistentes virtuales.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#F97316",
+  "orientation": "portrait-primary",
+  "lang": "es-AR",
+  "dir": "ltr",
+  "categories": ["business", "productivity", "automation"],
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Servicios",
+      "short_name": "Servicios",
+      "description": "Ver nuestros servicios de automatización",
+      "url": "/#servicios",
+      "icons": []
+    },
+    {
+      "name": "Contacto",
+      "short_name": "Contacto",
+      "description": "Agendar una llamada",
+      "url": "/#contacto",
+      "icons": []
+    }
+  ]
+}
